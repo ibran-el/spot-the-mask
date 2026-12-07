@@ -22,7 +22,7 @@
 OOP modular pipeline with clean separation of concerns.
 
 ```
-face-mask-classifier/
+spot-the-mask/
 ├── src/
 │   ├── data_loader.py     # Dataset, transforms, train/val/test splits
 │   ├── model.py           # EfficientNet-B0 + ResNet50 classifiers
@@ -46,8 +46,8 @@ face-mask-classifier/
 ## ⚙️ Setup
 
 ```bash
-git clone https://github.com/yourusername/face-mask-classifier.git
-cd face-mask-classifier
+git clone https://github.com/ibran-el/spot-the-mask.git
+cd spot-the-mask
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
